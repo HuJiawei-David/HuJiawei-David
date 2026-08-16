@@ -1,11 +1,6 @@
-### Hi there, I'm Hu Jiawei (David) 👋
+### Hu Jiawei (David)
+CS @ UoA | Backend & Systems Engineering
 
-CS student @ UoA | Backend Dev & LLM Research
-
-- **Core Tech:** Java, Spring Boot, Python, PyTorch, TypeScript, Next.js, Redis
-- **Current Focus:** Building scalable backend systems & financial NLP pipelines.
-- **Projects:**
-  - **High-Concurrency Platform (impaktr)**: High-concurrency volunteer platform utilizing Redis distributed locks. [Source] (https://impactlify.com/)
-  - **FinBERT Pipeline**: Real-time financial sentiment analysis and automated reporting. [Source] (https://www.kaggle.com/code/jiawei408/research-report)
-  - **Genomic Search Tool**: Optimized search latency using the Smith-Waterman algorithm in Java. [Source] (https://github.com/HuJiawei-David/VDRST)
-- **Connect:** [LinkedIn](https://www.linkedin.com/in/davidhu0408)
+- **Systems & Backend:** Java (Spring Boot), TypeScript, Python, Redis, Concurrency
+- **Research & AI:** PyTorch, LLM Optimization, Financial NLP (FinBERT)
+- **Projects:** [impaktr](https://impactlify.com) | [FinBERT Pipeline](https://www.kaggle.com/code/jiawei408/research-report) | [VDRST](https://github.com/HuJiawei-David/VDRST)
